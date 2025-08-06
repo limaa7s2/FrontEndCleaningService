@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formas de Pagamento</title>
+  <link rel="stylesheet" href="pagamento.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a class="active" href="#">Serviços</a>
+        <a href="#">Contratar</a>
+        <a href="#">Empresa</a>
+      </div>
+      <div class="nav-right">
+        <a href="#">Perfil</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="pagamento-container">
+    <h2>Formas de pagamento</h2>
+
+    <div class="opcoes">
+      <!-- Cartão de Crédito -->
+      <div class="opcao">
+        <label><input type="radio" name="pagamento"> <span>Cartão de Crédito</span></label>
+        <div class="logos">
+          <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+          <img src="https://img.icons8.com/color/48/mastercard-logo.png" alt="MasterCard">
+          <img src="https://logodownload.org/wp-content/uploads/2021/05/digio-logo-0.png" alt="Digio" class="custom-logo">
+          <img src="https://logodownload.org/wp-content/uploads/2019/10/neon-logo-1.png" alt="Neon" class="custom-logo">
+        </div>
+        <div class="parcelas">
+          <table>
+            <tr><td>1x sem juros de R$</td><td>xxx</td></tr>
+            <tr><td>2x sem juros de R$</td><td>xxx</td></tr>
+            <tr><td>3x sem juros de R$</td><td>xxx</td></tr>
+            <tr><td>4x sem juros de R$</td><td>xxx</td></tr>
+            <tr><td>5x sem juros de R$</td><td>xxx</td></tr>
+            <tr><td>6x sem juros de R$</td><td>xxx</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <!-- Débito Online -->
+      <div class="opcao">
+        <label><input type="radio" name="pagamento"> <span>Débito Online</span></label>
+        <div class="logos">
+          <img src="https://logodownload.org/wp-content/uploads/2016/10/itau-logo-1.png" alt="Itaú" class="custom-logo">
+          <img src="https://logodownload.org/wp-content/uploads/2016/09/bradesco-logo-1.png" alt="Bradesco" class="custom-logo">
+          <img src="https://logodownload.org/wp-content/uploads/2016/10/caixa-economica-federal-logo-2.png" alt="Caixa" class="custom-logo">
+        </div>
+        <div class="form-debito">
+          <p>CPF/CNPJ: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</p>
+          <p>Nome do portador (como impresso no cartão): xxxxxxxxxxxxxxx</p>
+          <p>Data de validade: xxxxxxxxxxxxxxxxxxxxx</p>
+          <p>Complete o número do seu cartão: xxxxxxxxxxxxxxxx</p>
+          <p>Código de segurança: xxxxxxxxxxxxxxxxxxxx</p>
+        </div>
+      </div>
+
+      <!-- Boleto Bancário -->
+      <div class="opcao">
+        <label><input type="radio" name="pagamento"> <span>Boleto Bancário</span></label>
+        <div class="boleto">
+          <img src="https://img.icons8.com/ios/100/bank-check.png" alt="Boleto Bancário" class="boleto-img">
+          <p class="boleto-info">Seu banco | 00000.00000 00000.000000 00000.000000 0 00000000000000</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

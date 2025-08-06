@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cadastro - DOMUSPRO</title>
+  <link rel="stylesheet" href="telacadastro.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="form-wrapper">
+      <div class="form-left">
+        <img src="imagens/logo.png" alt="Robô" class="robot-icon"/>
+        <div class="input-group">
+          <label>👤 Nome *</label>
+          <input type="text" placeholder="Digite seu nome" required>
+        </div>
+        <div class="input-group">
+          <label>👤 Sobrenome *</label>
+          <input type="text" placeholder="Digite seu sobrenome" required>
+        </div>
+        <div class="input-group">
+          <label>📞 Telefone *</label>
+          <input type="tel" placeholder="(99) 99999-9999" required>
+        </div>
+      </div>
+
+      <div class="form-right">
+        <div class="tipo-pessoa">
+          <button type="button" class="active">🏢 Pessoa jurídica</button>
+          <button type="button">🧍 Pessoa física</button>
+        </div>
+        <div class="input-group">
+          <label>🪪 Cpf *</label>
+          <input type="text" placeholder="000.000.000-00" required>
+        </div>
+        <div class="input-group">
+          <label>📧 Email *</label>
+          <input type="email" placeholder="Digite seu email" required>
+        </div>
+        <div class="input-group password">
+          <label>🔑 Senha *</label>
+          <input type="password" id="senha" placeholder="Digite sua senha" required>
+          <span onclick="toggleSenha()">👁️</span>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="termos" required>
+          <label for="termos">Você concorda com os Termos de uso e nossa Política de Privacidade.</label>
+        </div>
+        <button class="cadastro-button">CADASTRE-SE</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js">
+    function toggleSenha() {
+  const senhaInput = document.getElementById("senha");
+  if (senhaInput.type === "password") {
+    senhaInput.type = "text";
+  } else {
+    senhaInput.type = "password";
+  }
+}
+
+const tipoBtns = document.querySelectorAll(".tipo-pessoa button");
+tipoBtns.forEach(btn => {
+  btn.addEventListener("click", () => {
+    tipoBtns.forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+  });
+});
+
+  </script>
+</body>
+</html>
